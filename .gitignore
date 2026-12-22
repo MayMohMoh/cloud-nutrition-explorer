@@ -1,0 +1,17 @@
+# Environment and credentials
+.env
+.venv/
+*.pem
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS system files
+.DS_Store
+
+# Database backups
+*.backup
+
+# Original dataset
+data/ABBREV.xlsx
